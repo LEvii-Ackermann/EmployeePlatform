@@ -11,7 +11,7 @@ import {
   getEmployees,
   addEmployee,
   updateEmployee,
-} from "../services/Employee.Service";
+} from "../services/employeeService";
 
 const Home = () => {
   // Stores all employees received from the API
@@ -41,8 +41,6 @@ const Home = () => {
     async () => {
       const res =
         await getEmployees();
-
-      console.log(res);
 
       setEmployees(res.data);
       setLoading(false);
